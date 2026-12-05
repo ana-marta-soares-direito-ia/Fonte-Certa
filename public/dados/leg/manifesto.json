@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-04T05:18:55.963Z",
- "total": 179161,
+ "gerado": "2026-12-05T13:27:52.323Z",
+ "total": 179167,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -23,8 +23,8 @@
   {
    "grupo": "principal",
    "nome": "principal-4.json",
-   "n": 1145,
-   "mb": 0.75
+   "n": 1147,
+   "mb": 0.76
   },
   {
    "grupo": "outros",
@@ -54,7 +54,7 @@
    "grupo": "outros",
    "nome": "outros-5.json",
    "n": 15000,
-   "mb": 8.67
+   "mb": 8.66
   },
   {
    "grupo": "outros",
@@ -77,7 +77,7 @@
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2099,
+   "n": 2103,
    "mb": 1.33
   },
   {
@@ -95,15 +95,15 @@
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179161,
+   "n": 179167,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
-  "decreto-lei|in_force": 12612,
+  "decreto-lei|in_force": 12613,
   "portaria|in_force": 77879,
-  "portaria|repealed": 8900,
+  "portaria|repealed": 8901,
   "lei|in_force": 3682,
   "lei|repealed": 499,
   "resolucao-assembleia-nacional|in_force": 35,
@@ -118,7 +118,7 @@
   "resolucao|in_force": 3528,
   "decreto-lei|expired": 35,
   "resolucao-conselho-ministros-para-assuntos-economicos|in_force": 1,
-  "resolucao-conselho-ministros|in_force": 6508,
+  "resolucao-conselho-ministros|in_force": 6512,
   "resolucao-conselho-ministros|repealed": 508,
   "lei-constitucional|in_force": 8,
   "resolucao|repealed": 70,
