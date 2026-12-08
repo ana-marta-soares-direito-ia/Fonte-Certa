@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-07T15:28:05.698Z",
- "total": 179167,
+ "gerado": "2026-12-08T15:37:29.708Z",
+ "total": 179177,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -23,7 +23,7 @@
   {
    "grupo": "principal",
    "nome": "principal-4.json",
-   "n": 1147,
+   "n": 1149,
    "mb": 0.76
   },
   {
@@ -36,7 +36,7 @@
    "grupo": "outros",
    "nome": "outros-2.json",
    "n": 15000,
-   "mb": 11.23
+   "mb": 11.24
   },
   {
    "grupo": "outros",
@@ -60,7 +60,7 @@
    "grupo": "outros",
    "nome": "outros-6.json",
    "n": 15000,
-   "mb": 11.12
+   "mb": 11.13
   },
   {
    "grupo": "outros",
@@ -77,32 +77,32 @@
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2103,
-   "mb": 1.33
+   "n": 2111,
+   "mb": 1.34
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8943,
+   "n": 8941,
    "mb": 6.66
   },
   {
    "grupo": "juris",
    "nome": "jurisprudencia-dr.json",
-   "n": 769,
+   "n": 770,
    "mb": 0.63
   },
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179167,
+   "n": 179177,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
-  "decreto-lei|in_force": 12613,
-  "portaria|in_force": 77879,
+  "decreto-lei|in_force": 12615,
+  "portaria|in_force": 77881,
   "portaria|repealed": 8901,
   "lei|in_force": 3682,
   "lei|repealed": 499,
@@ -118,7 +118,7 @@
   "resolucao|in_force": 3528,
   "decreto-lei|expired": 35,
   "resolucao-conselho-ministros-para-assuntos-economicos|in_force": 1,
-  "resolucao-conselho-ministros|in_force": 6512,
+  "resolucao-conselho-ministros|in_force": 6514,
   "resolucao-conselho-ministros|repealed": 508,
   "lei-constitucional|in_force": 8,
   "resolucao|repealed": 70,
@@ -131,7 +131,7 @@
   "despacho-normativo|partially_repealed": 11,
   "decreto-regulamentar|partially_repealed": 60,
   "decreto-presidente-republica|in_force": 5708,
-  "resolucao-assembleia-republica|in_force": 4862,
+  "resolucao-assembleia-republica|in_force": 4865,
   "decreto-governo|in_force": 271,
   "decreto-presidente-republica|repealed": 348,
   "decreto-governo|repealed": 22,
@@ -171,7 +171,7 @@
   "decreto-representante-republica-para-regiao-autonoma-madeira|in_force": 34,
   "acordao-supremo-tribunal-justica|in_force": 213,
   "decreto-representante-republica-para-regiao-autonoma-acores|in_force": 24,
-  "acordao-tribunal-constitucional|in_force": 168,
+  "acordao-tribunal-constitucional|in_force": 169,
   "acordo-colectivo-trabalho|in_force": 1,
   "mapa-oficial|in_force": 10,
   "declaracao-rectificacao-extracto|in_force": 1,
