@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-10T19:49:34.614Z",
- "total": 179180,
+ "gerado": "2026-12-11T20:59:48.302Z",
+ "total": 179193,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -23,7 +23,7 @@
   {
    "grupo": "principal",
    "nome": "principal-4.json",
-   "n": 1150,
+   "n": 1155,
    "mb": 0.76
   },
   {
@@ -72,19 +72,19 @@
    "grupo": "outros",
    "nome": "outros-8.json",
    "n": 15000,
-   "mb": 9.19
+   "mb": 9.18
   },
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2113,
+   "n": 2120,
    "mb": 1.34
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8944,
-   "mb": 6.66
+   "n": 8957,
+   "mb": 6.67
   },
   {
    "grupo": "juris",
@@ -95,20 +95,20 @@
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179180,
+   "n": 179193,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
-  "decreto-lei|in_force": 12616,
-  "portaria|in_force": 77881,
-  "portaria|repealed": 8901,
+  "decreto-lei|in_force": 12620,
+  "portaria|in_force": 77880,
+  "portaria|repealed": 8902,
   "lei|in_force": 3682,
   "lei|repealed": 499,
   "resolucao-assembleia-nacional|in_force": 35,
   "acordao-doutrinario|in_force": 60,
-  "decreto-lei|repealed": 10855,
+  "decreto-lei|repealed": 10856,
   "decreto|repealed": 489,
   "decreto-lei|partially_repealed": 154,
   "portaria|expired": 22,
@@ -131,7 +131,7 @@
   "despacho-normativo|partially_repealed": 11,
   "decreto-regulamentar|partially_repealed": 60,
   "decreto-presidente-republica|in_force": 5708,
-  "resolucao-assembleia-republica|in_force": 4865,
+  "resolucao-assembleia-republica|in_force": 4871,
   "decreto-governo|in_force": 271,
   "decreto-presidente-republica|repealed": 348,
   "decreto-governo|repealed": 22,
@@ -177,7 +177,7 @@
   "declaracao-rectificacao-extracto|in_force": 1,
   "decreto-representante-republica-para-regiao-autonoma-madeira|repealed": 11,
   "declaracao-retificacao|repealed": 7,
-  "declaracao-retificacao|in_force": 5879,
+  "declaracao-retificacao|in_force": 5880,
   "portaria-extrato|in_force": 14,
   "despacho|in_force": 8,
   "declaracao-retificacao-extrato|in_force": 7,
@@ -194,7 +194,7 @@
   "despacho|expired": 1,
   "deliberacao|in_force": 2,
   "decreto|expired": 2,
-  "resolucao-assembleia-legislativa-regiao-autonoma-madeira|in_force": 621,
+  "resolucao-assembleia-legislativa-regiao-autonoma-madeira|in_force": 622,
   "despacho-normativo|expired": 1,
   "diretiva|in_force": 1,
   "diretiva|expired": 1,
