@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-16T00:29:39.158Z",
- "total": 179214,
+ "gerado": "2026-12-16T15:30:46.509Z",
+ "total": 179218,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -23,7 +23,7 @@
   {
    "grupo": "principal",
    "nome": "principal-4.json",
-   "n": 1159,
+   "n": 1160,
    "mb": 0.76
   },
   {
@@ -54,7 +54,7 @@
    "grupo": "outros",
    "nome": "outros-5.json",
    "n": 15000,
-   "mb": 8.66
+   "mb": 8.65
   },
   {
    "grupo": "outros",
@@ -77,13 +77,13 @@
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2137,
+   "n": 2140,
    "mb": 1.36
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8951,
+   "n": 8955,
    "mb": 6.67
   },
   {
@@ -95,14 +95,14 @@
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179214,
+   "n": 179218,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
   "decreto-lei|in_force": 12624,
-  "portaria|in_force": 77882,
+  "portaria|in_force": 77885,
   "portaria|repealed": 8902,
   "lei|in_force": 3682,
   "lei|repealed": 499,
@@ -141,7 +141,7 @@
   "resolucao-assembleia-republica|repealed": 44,
   "declaracao-rectificacao|in_force": 10939,
   "decreto-legislativo-regional|repealed": 582,
-  "decreto-regulamentar-regional|in_force": 1384,
+  "decreto-regulamentar-regional|in_force": 1385,
   "aviso|in_force": 34,
   "declaracao-rectificacao|repealed": 39,
   "declaracao-rectificacao|partially_repealed": 6,
