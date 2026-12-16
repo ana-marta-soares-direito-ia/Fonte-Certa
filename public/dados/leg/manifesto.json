@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-14T20:58:55.066Z",
- "total": 179210,
+ "gerado": "2026-12-16T00:29:39.158Z",
+ "total": 179214,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -23,7 +23,7 @@
   {
    "grupo": "principal",
    "nome": "principal-4.json",
-   "n": 1158,
+   "n": 1159,
    "mb": 0.76
   },
   {
@@ -42,7 +42,7 @@
    "grupo": "outros",
    "nome": "outros-3.json",
    "n": 15000,
-   "mb": 9.83
+   "mb": 9.82
   },
   {
    "grupo": "outros",
@@ -72,18 +72,18 @@
    "grupo": "outros",
    "nome": "outros-8.json",
    "n": 15000,
-   "mb": 9.19
+   "mb": 9.18
   },
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2134,
-   "mb": 1.35
+   "n": 2137,
+   "mb": 1.36
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8956,
+   "n": 8951,
    "mb": 6.67
   },
   {
@@ -95,14 +95,14 @@
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179210,
+   "n": 179214,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
-  "decreto-lei|in_force": 12623,
-  "portaria|in_force": 77881,
+  "decreto-lei|in_force": 12624,
+  "portaria|in_force": 77882,
   "portaria|repealed": 8902,
   "lei|in_force": 3682,
   "lei|repealed": 499,
@@ -130,8 +130,8 @@
   "decreto-regulamentar|repealed": 681,
   "despacho-normativo|partially_repealed": 11,
   "decreto-regulamentar|partially_repealed": 60,
-  "decreto-presidente-republica|in_force": 5714,
-  "resolucao-assembleia-republica|in_force": 4876,
+  "decreto-presidente-republica|in_force": 5715,
+  "resolucao-assembleia-republica|in_force": 4877,
   "decreto-governo|in_force": 271,
   "decreto-presidente-republica|repealed": 348,
   "decreto-governo|repealed": 22,
