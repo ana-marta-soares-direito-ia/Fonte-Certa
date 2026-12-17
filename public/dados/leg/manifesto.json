@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-16T15:30:46.509Z",
- "total": 179218,
+ "gerado": "2026-12-17T11:04:39.345Z",
+ "total": 179221,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -77,13 +77,13 @@
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2140,
+   "n": 2143,
    "mb": 1.36
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8955,
+   "n": 8958,
    "mb": 6.67
   },
   {
@@ -95,14 +95,14 @@
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179218,
+   "n": 179221,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
   "decreto-lei|in_force": 12624,
-  "portaria|in_force": 77885,
+  "portaria|in_force": 77888,
   "portaria|repealed": 8902,
   "lei|in_force": 3682,
   "lei|repealed": 499,
