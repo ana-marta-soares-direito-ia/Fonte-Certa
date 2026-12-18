@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-17T11:04:39.345Z",
- "total": 179221,
+ "gerado": "2026-12-18T10:40:48.779Z",
+ "total": 179235,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -23,7 +23,7 @@
   {
    "grupo": "principal",
    "nome": "principal-4.json",
-   "n": 1160,
+   "n": 1161,
    "mb": 0.76
   },
   {
@@ -36,7 +36,7 @@
    "grupo": "outros",
    "nome": "outros-2.json",
    "n": 15000,
-   "mb": 11.24
+   "mb": 11.25
   },
   {
    "grupo": "outros",
@@ -77,32 +77,32 @@
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2143,
-   "mb": 1.36
+   "n": 2156,
+   "mb": 1.37
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8958,
-   "mb": 6.67
+   "n": 8963,
+   "mb": 6.68
   },
   {
    "grupo": "juris",
    "nome": "jurisprudencia-dr.json",
-   "n": 770,
+   "n": 772,
    "mb": 0.63
   },
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179221,
+   "n": 179235,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
-  "decreto-lei|in_force": 12624,
-  "portaria|in_force": 77888,
+  "decreto-lei|in_force": 12625,
+  "portaria|in_force": 77896,
   "portaria|repealed": 8902,
   "lei|in_force": 3682,
   "lei|repealed": 499,
@@ -118,7 +118,7 @@
   "resolucao|in_force": 3528,
   "decreto-lei|expired": 35,
   "resolucao-conselho-ministros-para-assuntos-economicos|in_force": 1,
-  "resolucao-conselho-ministros|in_force": 6517,
+  "resolucao-conselho-ministros|in_force": 6520,
   "resolucao-conselho-ministros|repealed": 508,
   "lei-constitucional|in_force": 8,
   "resolucao|repealed": 70,
@@ -171,7 +171,7 @@
   "decreto-representante-republica-para-regiao-autonoma-madeira|in_force": 34,
   "acordao-supremo-tribunal-justica|in_force": 213,
   "decreto-representante-republica-para-regiao-autonoma-acores|in_force": 24,
-  "acordao-tribunal-constitucional|in_force": 169,
+  "acordao-tribunal-constitucional|in_force": 171,
   "acordo-colectivo-trabalho|in_force": 1,
   "mapa-oficial|in_force": 10,
   "declaracao-rectificacao-extracto|in_force": 1,
