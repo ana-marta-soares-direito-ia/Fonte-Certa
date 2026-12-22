@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-21T11:55:44.177Z",
- "total": 179251,
+ "gerado": "2026-12-22T11:43:56.490Z",
+ "total": 179258,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -23,7 +23,7 @@
   {
    "grupo": "principal",
    "nome": "principal-4.json",
-   "n": 1168,
+   "n": 1169,
    "mb": 0.77
   },
   {
@@ -54,7 +54,7 @@
    "grupo": "outros",
    "nome": "outros-5.json",
    "n": 15000,
-   "mb": 8.65
+   "mb": 8.64
   },
   {
    "grupo": "outros",
@@ -77,14 +77,14 @@
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2165,
-   "mb": 1.37
+   "n": 2171,
+   "mb": 1.38
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8965,
-   "mb": 6.68
+   "n": 8960,
+   "mb": 6.67
   },
   {
    "grupo": "juris",
@@ -95,14 +95,14 @@
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179251,
+   "n": 179258,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
-  "decreto-lei|in_force": 12628,
-  "portaria|in_force": 77898,
+  "decreto-lei|in_force": 12629,
+  "portaria|in_force": 77899,
   "portaria|repealed": 8902,
   "lei|in_force": 3685,
   "lei|repealed": 499,
@@ -118,7 +118,7 @@
   "resolucao|in_force": 3528,
   "decreto-lei|expired": 35,
   "resolucao-conselho-ministros-para-assuntos-economicos|in_force": 1,
-  "resolucao-conselho-ministros|in_force": 6523,
+  "resolucao-conselho-ministros|in_force": 6528,
   "resolucao-conselho-ministros|repealed": 508,
   "lei-constitucional|in_force": 8,
   "resolucao|repealed": 70,
