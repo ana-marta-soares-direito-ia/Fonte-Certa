@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-22T11:43:56.490Z",
- "total": 179258,
+ "gerado": "2026-12-23T11:34:21.550Z",
+ "total": 179265,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -66,7 +66,7 @@
    "grupo": "outros",
    "nome": "outros-7.json",
    "n": 15000,
-   "mb": 9.1
+   "mb": 9.11
   },
   {
    "grupo": "outros",
@@ -77,14 +77,14 @@
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2171,
+   "n": 2178,
    "mb": 1.38
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8960,
-   "mb": 6.67
+   "n": 8967,
+   "mb": 6.68
   },
   {
    "grupo": "juris",
@@ -95,14 +95,14 @@
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179258,
+   "n": 179265,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
   "decreto-lei|in_force": 12629,
-  "portaria|in_force": 77899,
+  "portaria|in_force": 77900,
   "portaria|repealed": 8902,
   "lei|in_force": 3685,
   "lei|repealed": 499,
@@ -118,7 +118,7 @@
   "resolucao|in_force": 3528,
   "decreto-lei|expired": 35,
   "resolucao-conselho-ministros-para-assuntos-economicos|in_force": 1,
-  "resolucao-conselho-ministros|in_force": 6528,
+  "resolucao-conselho-ministros|in_force": 6529,
   "resolucao-conselho-ministros|repealed": 508,
   "lei-constitucional|in_force": 8,
   "resolucao|repealed": 70,
@@ -131,7 +131,7 @@
   "despacho-normativo|partially_repealed": 11,
   "decreto-regulamentar|partially_repealed": 60,
   "decreto-presidente-republica|in_force": 5715,
-  "resolucao-assembleia-republica|in_force": 4881,
+  "resolucao-assembleia-republica|in_force": 4884,
   "decreto-governo|in_force": 271,
   "decreto-presidente-republica|repealed": 348,
   "decreto-governo|repealed": 22,
@@ -177,7 +177,7 @@
   "declaracao-rectificacao-extracto|in_force": 1,
   "decreto-representante-republica-para-regiao-autonoma-madeira|repealed": 11,
   "declaracao-retificacao|repealed": 7,
-  "declaracao-retificacao|in_force": 5880,
+  "declaracao-retificacao|in_force": 5881,
   "portaria-extrato|in_force": 14,
   "despacho|in_force": 8,
   "declaracao-retificacao-extrato|in_force": 7,
@@ -194,7 +194,7 @@
   "despacho|expired": 1,
   "deliberacao|in_force": 2,
   "decreto|expired": 2,
-  "resolucao-assembleia-legislativa-regiao-autonoma-madeira|in_force": 622,
+  "resolucao-assembleia-legislativa-regiao-autonoma-madeira|in_force": 623,
   "despacho-normativo|expired": 1,
   "diretiva|in_force": 1,
   "diretiva|expired": 1,
