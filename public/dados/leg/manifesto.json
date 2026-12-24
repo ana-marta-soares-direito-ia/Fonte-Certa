@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-23T11:34:21.550Z",
- "total": 179265,
+ "gerado": "2026-12-24T11:36:13.526Z",
+ "total": 179276,
  "ficheiros": [
   {
    "grupo": "principal",
@@ -23,20 +23,20 @@
   {
    "grupo": "principal",
    "nome": "principal-4.json",
-   "n": 1169,
+   "n": 1170,
    "mb": 0.77
   },
   {
    "grupo": "outros",
    "nome": "outros-1.json",
    "n": 15000,
-   "mb": 10.97
+   "mb": 10.96
   },
   {
    "grupo": "outros",
    "nome": "outros-2.json",
    "n": 15000,
-   "mb": 11.25
+   "mb": 11.26
   },
   {
    "grupo": "outros",
@@ -77,14 +77,14 @@
   {
    "grupo": "outros",
    "nome": "outros-9.json",
-   "n": 2178,
-   "mb": 1.38
+   "n": 2188,
+   "mb": 1.39
   },
   {
    "grupo": "recentes",
    "nome": "recentes.json",
-   "n": 8967,
-   "mb": 6.68
+   "n": 8978,
+   "mb": 6.69
   },
   {
    "grupo": "juris",
@@ -95,14 +95,14 @@
   {
    "grupo": "versoes",
    "nome": "versoes/",
-   "n": 179265,
+   "n": 179276,
    "pastas": 179
   }
  ],
  "porTipoEstado": {
   "decreto|in_force": 8346,
   "decreto-lei|in_force": 12629,
-  "portaria|in_force": 77900,
+  "portaria|in_force": 77902,
   "portaria|repealed": 8902,
   "lei|in_force": 3685,
   "lei|repealed": 499,
@@ -118,7 +118,7 @@
   "resolucao|in_force": 3528,
   "decreto-lei|expired": 35,
   "resolucao-conselho-ministros-para-assuntos-economicos|in_force": 1,
-  "resolucao-conselho-ministros|in_force": 6529,
+  "resolucao-conselho-ministros|in_force": 6536,
   "resolucao-conselho-ministros|repealed": 508,
   "lei-constitucional|in_force": 8,
   "resolucao|repealed": 70,
@@ -141,7 +141,7 @@
   "resolucao-assembleia-republica|repealed": 44,
   "declaracao-rectificacao|in_force": 10939,
   "decreto-legislativo-regional|repealed": 582,
-  "decreto-regulamentar-regional|in_force": 1385,
+  "decreto-regulamentar-regional|in_force": 1386,
   "aviso|in_force": 34,
   "declaracao-rectificacao|repealed": 39,
   "declaracao-rectificacao|partially_repealed": 6,
@@ -177,7 +177,7 @@
   "declaracao-rectificacao-extracto|in_force": 1,
   "decreto-representante-republica-para-regiao-autonoma-madeira|repealed": 11,
   "declaracao-retificacao|repealed": 7,
-  "declaracao-retificacao|in_force": 5881,
+  "declaracao-retificacao|in_force": 5882,
   "portaria-extrato|in_force": 14,
   "despacho|in_force": 8,
   "declaracao-retificacao-extrato|in_force": 7,
